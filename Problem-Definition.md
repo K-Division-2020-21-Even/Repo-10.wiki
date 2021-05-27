@@ -26,7 +26,7 @@
 * Detecting objects
 
 ## Problem definition Ver 1.1
-* Design a BOT which mimics walking of frog and also detects objects and should be less in weight as much as possible.
+Design a BOT which mimics walking of frog and also detects objects and should be less in weight as much as possible.
 
 ## Constraints
 * Height of the bot : 30 cm
@@ -34,7 +34,7 @@
 * It should've 4 legs 
 
 ## Problem Definition Ver 1.2
-* Design a walking BOT which mimics the walking of any animal. The BOT must have 4 legs and it shouldn't be more than 30 cm. The BOT should be built with Budget of 3500/-
+Design a walking BOT which mimics the walking of any animal. The BOT must have 4 legs and it shouldn't be more than 30 cm. The BOT should be built with Budget of 3500/-
 
 ## Functions
 * The BOT should walk
@@ -44,7 +44,7 @@
 * Indicate battery level 
 
 ## Problem Definition Ver 1.3
- Design a BOT which imitates walking of a frog . It should be able to control it remotely and change its direction when it detects any obstacles. Also it should indicate its battery level and alert us when battery is about to die.
+Design a BOT which imitates walking of a frog . It should be able to control it remotely and change its direction when it detects any obstacles. Also it should indicate its battery level and alert us when battery is about to die.
 
 #  Finalized Problem definition
 Design a BOT which mimics the action of frog. The bot should not exceed 25 cm in height and it should weigh as less as possible.It should be able to detect obstacles and jump over it after detecting. It must have 4 legs and should be able to control remotely. There should be a battery indicator which can alert us when battery of the BOT is about to die. Budget limit for designing this BOT is 3500/-.
