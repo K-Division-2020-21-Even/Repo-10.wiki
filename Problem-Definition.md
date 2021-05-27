@@ -21,19 +21,19 @@
 |6|What are the  actions do you expect the BOT to do?|Just walking,Mimic walking of an animal- Frog |Objective/Function|
 |7|How many legs do you want the BOT to have?|Four|Constraints|
 |8|Would you like to control the BOT remotely?|Yes|Function|
-|9|Do you want any extra features in the BOT?|Yes,Detecting obstacles|Objective/Functions|
-|10|How will the BOT be powered?|Battery|Function/Objective|
-|11|Do you want the BOT to have battery indicator?|Yes,Alert us when when baterry is low|Function|
-|12|Do you want the BOT to tackle objects?|Yes|Function|
+|9|what features do you need  in the BOT?|Yes,Detecting obstacles|Objective/Functions|
+|10|Do you need any extra feature in the BOT?|Yes, after detecting the obstacles it should jump over it|Objective/Functions|
+|11|How will the BOT be powered?|Battery|Function/Objective|
+|12|Do you want the BOT to have battery indicator?|Yes,Alert us when when baterry is low|Function|
+|13|Do you want the BOT to tackle objects?|Yes|Function|
 
 ## Objectives
-* Communication with the BOT
 * It should weigh less
 * Mimic walking of an animal- Frog
 * Detecting objects
 
 ## Problem definition Ver 1.1
-* Design a BOT which communicates and weighs less that mimics walking of any animal and also detects objects.
+* Design a BOT which mimics walking of frog and also detects objects and should be less in weight as much as possible.
 
 ## Constraints
 * Height of the bot : 30 cm
@@ -45,13 +45,13 @@
 
 ## Functions
 * The BOT should walk
-* Communicate
 * Controlling Remotely
-* Change direction after detecting obstacles
+* detecting obstacles
+* to jump over the obstacle after detecting the obtas
 * Indicate battery level 
 
 ## Problem Definition Ver 1.3
-* Design a BOT which immitates walking of any animal and communicates. It should be able to control it remotely and change its direction when it detects any obstacles. Also it should indicate its battery level and alert us when battery is about to die.
+* Design a BOT which immitates walking of a frog . It should be able to control it remotely and change its direction when it detects any obstacles. Also it should indicate its battery level and alert us when battery is about to die.
 
 ## Finalized Problem definition
 *Design a BOT which mimics the action of frog. The bot should not exceed 25 cm in height and it should weigh as less as possible.It should be able to detect obstacles and jump over it after detecting. It must have 4 legs and should be able to control remotely. There should be a battery indicator which can alert us when battery of the BOT is about to die. Budget limit for designing this BOT is 3500/-.
