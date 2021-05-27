@@ -5,17 +5,16 @@
 ###  Engineers/Designers :  Priyansh, Aniruddha, Bhuvi, Neeraj, Anushree
 
 |Sl.No|Questions|Answers by the client|Objective/Function/Constraints|
-|-----|---------|---------------------|------------------------------|
-|1|Do you want the BOT to communicate?|Yes| Objective/Function|
+|1|Do you want the bot to communicate?|Yes it should make sound when it detects obstacles|objective|
 |2|What will be the functionality of the bot?|Walking |Function|
-|3|What must be the height of the BOT?|Around 30 cm |Constraints|
+|3|What must be the height of the BOT?|less than 24 cm |Constraints|
 |4|How much does the BOT weigh?|As less as possible |Objective|
 |5|What will be the budget for the BOT?|3500/-|Constraints|
-|6|What are the  actions do you expect the BOT to do?|Just walking, Mimic walking of an animal- Frog |Objective/Function|
+|6|What are the  actions do you expect the BOT to do?|Just walking, Mimic walking of an animal- spider |Function|
 |7|How many legs do you want the BOT to have?|Four|Constraints|
-|8|Would you like to control the BOT remotely?|Yes|Function|
+|8|Would you like to control the BOT remotely?|Yes|Function/obejctive|
 |9|what features do you need  in the BOT?|Detecting obstacles|Objective/Functions|
-|10|Do you need any extra feature in the BOT?|Yes, after detecting the obstacles it should jump over it|Objective/Functions|
+|10|Do you need any extra feature in the BOT?|Yes, after detecting the obstacles it should jump over it|Objective|
 |11|How will the BOT be powered?|Battery|Function/Objective|
 |12|Do you want the BOT to have battery indicator?|Yes,Alert us when when baterry is low|Function|
 |13|Do you want the BOT to tackle objects?|Yes|Function|
