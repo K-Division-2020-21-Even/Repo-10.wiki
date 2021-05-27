@@ -3,11 +3,11 @@
 #### CLient/User 
    Jyoti Gadad
 #### Engineers/Designers
-   * Priyansh,
-*Aniruddha,
-*Bhuvi,
-*Neeraj,
-*Anushree
+ Priyansh,
+ Aniruddha,
+ Bhuvi,
+ Neeraj,
+ Anushree
 
 |Sl.No|Questions|Answers by the client|Objective/Function/Constraints|
 |-----|---------|---------------------|------------------------------|
