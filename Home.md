@@ -1,4 +1,4 @@
-## Need statements :
+## Need statement :
   Design bio mimic bot which is able mimic the biological activities of organisms.
 
 ## Team members details:
