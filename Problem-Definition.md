@@ -1,10 +1,10 @@
 
 ***
-#### Need statement
+## Need statement
    Bio mimic BOTS
-#### CLient/User 
+##  CLient/User 
    Jyoti Gadad
-#### Engineers/Designers
+##  Engineers/Designers
  Priyansh,
  Aniruddha,
  Bhuvi,
@@ -51,9 +51,9 @@
 * Indicate battery level 
 
 ## Problem Definition Ver 1.3
-* Design a BOT which immitates walking of a frog . It should be able to control it remotely and change its direction when it detects any obstacles. Also it should indicate its battery level and alert us when battery is about to die.
+ Design a BOT which immitates walking of a frog . It should be able to control it remotely and change its direction when it detects any obstacles. Also it should indicate its battery level and alert us when battery is about to die.
 
-## Finalized Problem definition
-*Design a BOT which mimics the action of frog. The bot should not exceed 25 cm in height and it should weigh as less as possible.It should be able to detect obstacles and jump over it after detecting. It must have 4 legs and should be able to control remotely. There should be a battery indicator which can alert us when battery of the BOT is about to die. Budget limit for designing this BOT is 3500/-.
+#  Finalized Problem definition
+Design a BOT which mimics the action of frog. The bot should not exceed 25 cm in height and it should weigh as less as possible.It should be able to detect obstacles and jump over it after detecting. It must have 4 legs and should be able to control remotely. There should be a battery indicator which can alert us when battery of the BOT is about to die. Budget limit for designing this BOT is 3500/-.
 
 
