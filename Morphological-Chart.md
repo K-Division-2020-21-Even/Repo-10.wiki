@@ -2,7 +2,7 @@
 |------|------------|---|--------|----|-----|
 |1|Sensing Objects|Ultrasonic sensors|Photoelectric sensors|Photo Diodes|---|
 |2|Movement|Servo motors|Brushless DC motors|Stepper Motors|PMDC motors|
-|3|Changing Directions|Wheels|Robotic legs|----|----|
+|3|Changing Directions|Wheels|Robotic legs|Motor used for movement|----|
 |4|Obstacle Indication|LED|Buzzer| 
 |5|Arms Movement|Servo motors|Brushless DC motors|Stepper Motors|PMDC motors|
 |6|Movement Speed|Remotely Controlled|
