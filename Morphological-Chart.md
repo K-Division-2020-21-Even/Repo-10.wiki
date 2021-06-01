@@ -7,10 +7,5 @@
 |5|Arms Movement|Servo motors|Brushless DC motors|Stepper Motors|PMDC motors|
 |6|Movement Speed|Remotely Controlled|
 |7|Proximity sensors |Ultrasonic sensors|Photoelectric sensors|Photo Diodes|
-
-
-
-
- 		
-		
- 
+|8|Battery Indication|Digital Indicator|Analog Indicator|Led Indicator|
+|9|count steps| Step Detecting sensor|Micro Bit|Accelerometer|
