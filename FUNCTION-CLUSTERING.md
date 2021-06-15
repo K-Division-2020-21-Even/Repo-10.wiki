@@ -2,9 +2,10 @@
 |Spider  Bot|
 |-----------|
 
-|1. Walking|2. Detecting Obstacles|3. Indication|4. Display|
-|----------|----------------------|-------------|----------|
-|a) Sense object|a) sense objects ahead|a) Led indication|a) Displaying Speed Levels|
-|b) speed levels|b) stop movement if obstacle encountered|b) low battery indication|b) Displaying Battery Levels|
+|1. Walking Unit|2. Detecting Unit|3. Indicating Unit|
+|----------|----------------------|------------------|
+|a) Sense object|a) sense objects ahead|a) Led indication|
+|b) speed levels|b) stop movement if obstacle encountered|b) low battery indication|
 |c) counting step|c) change direction if obstacle encountered|c) obstacle indication|
-||d} Make sound after detecting obsatcles|
+||d} Make sound after detecting obsatcles|d) Displaying Battery Levels|
+|||e) Displaying Speed Levels|
