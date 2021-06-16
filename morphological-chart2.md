@@ -1,1 +1,0 @@
-![](Morphological Chart (1) - Word 16-06-2021 15_45_16)
