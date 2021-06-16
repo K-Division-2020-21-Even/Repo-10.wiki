@@ -10,4 +10,3 @@
 |8|Battery Indication|Digital Indicator|Analog Indicator|Led Indicator|
 |9|count steps| Step Detecting sensor|Micro Bit|Accelerometer|Arduino UNO|
 
-![Morphological chart](https://ibb.co/tPR2bnn)
