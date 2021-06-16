@@ -9,4 +9,5 @@
 |7|Proximity sensors |Ultrasonic sensors|Photoelectric sensors|Photo Diodes|
 |8|Battery Indication|Digital Indicator|Analog Indicator|Led Indicator|
 |9|count steps| Step Detecting sensor|Micro Bit|Accelerometer|Arduino UNO|
-![](https://ibb.co/tPR2bnn)
+
+![]([url=https://ibb.co/tPR2bnn][img]https://i.ibb.co/DgdM7mm/Morphological-Chart-1-1.jpg[/img][/url])
