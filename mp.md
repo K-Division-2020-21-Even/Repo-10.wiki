@@ -1,0 +1,1 @@
+https://5.imimg.com/data5/WW/EC/XU/SELLER-37611021/accelerometer-adxl335-adxl345-500x500.jpg
