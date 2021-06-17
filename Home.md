@@ -1,6 +1,6 @@
 
 ## Need statement :
- BIO MIMIC BOT
+## BIO MIMIC BOT
 
 ## Team members details:
 
